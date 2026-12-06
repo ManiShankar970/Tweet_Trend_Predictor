@@ -19,6 +19,9 @@ This project analyzes tweet engagement features such as:
 
 and predicts whether the tweet is likely to trend.
 
+## Deployed URL:
+https://tweettrendpredictor-rmzyjplzlgzuepkpxtkjhz.streamlit.app/
+
 #EXAMPLE PICS:
 <img width="1572" height="911" alt="image" src="https://github.com/user-attachments/assets/f70f151c-96c8-4e43-9ba4-81762cc6a77b" />
 
